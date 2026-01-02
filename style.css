@@ -1,0 +1,278 @@
+:root {
+  --dark: #0f2a4e;
+  --light: #2d77a4;
+  --white: #edcc96;
+  --light-bg: #0f2a4e;
+}
+
+
+.bg-body-tertiary {
+  background-color: var(--dark) !important;
+}
+
+.navbar-brand {
+  color: var(--white);
+  text-transform: uppercase;
+  font-weight: 700;
+  text-shadow: 0 0 3px var(--light);
+}
+
+.nav-link {
+  color: var(--white);
+  text-transform: uppercase;
+}
+
+.phone-link {
+  color: var(--white) !important;
+  text-decoration: none;
+}
+
+.phone-link i {
+  color: var(--light);
+  font-size: 24px;
+}
+
+.phone-link p {
+  margin-bottom: 0;
+  text-transform: uppercase;
+}
+
+.phone-link .number {
+  font-weight: 700;
+  font-size: 20px;
+}
+
+.phone-link .info {
+  font-weight: 300;
+  font-size: 12px;
+}
+
+.navbar {
+  padding: 1.5rem 0;
+}
+
+#offer {
+  background: gainsboro;
+  padding: 120px 0;
+  background: url('img/8.jpg') 0 40% / cover no-repeat;
+}
+
+#offer .content {
+  background: rgba(24, 24, 24, 0.4);
+  text-align: center;
+  color: var(--white);
+  padding: 40px;
+  text-transform: uppercase;
+  width: 50%;
+  margin: 0 auto;
+}
+
+#offer .content h1 {
+  font-weight: 900;
+}
+
+.btn-custom {
+  background: var(--light);
+  color: var(--white);
+  border-radius: 0;
+  padding: 15px 25px;
+}
+
+.btn-custom:hover {
+  background: var(--dark);
+}
+
+#services {
+  padding: 80px 0;
+  background: var(--light-bg);
+}
+
+#services .card {
+  text-align: center;
+  border: none;
+  background: gainsboro;
+}
+
+#services .card * {
+  border: none;
+}
+
+#services .card-title {
+  color: var(--dark);
+  text-transform: uppercase;
+  font-weight: 900;
+  font-size: 24px;
+}
+
+#services .btn {
+  display: block;
+}
+
+#numbers { 
+  background: var(--light);
+  padding: 80px 0;
+  text-align: center;
+  color: var(--white);
+  text-transform: uppercase;
+}
+
+#numbers .number {
+  font-weight: 900;
+  font-size: 4rem;
+}
+
+#callback {
+  padding: 80px 0;
+  text-align: center;
+  text-decoration: bold;
+  background: var(--light-bg);
+}
+
+#callback .wrapper-form {
+  width: 70%;
+  margin: 0 auto;
+  padding: 80px;
+  background: #1f1b1b;
+}
+
+#callback h2 {
+  text-transform: uppercase;
+  font-weight: 900;
+  font-size: 28px;
+  margin-bottom: 0;
+  color: var(--white);
+}
+
+#callback p {
+  font-weight: 200;
+  color: var(--white);
+}
+
+#callback form {
+  margin-top: 30px;
+}
+
+#callback .d-flex input {
+  width: 100%;
+  border-radius: 10px;
+  box-shadow: 0 0 8px rgba(24, 24, 24, 0.4);
+  border: 1px solid transparent;
+  padding: 20px 30px;
+}
+
+#callback .checkbox-field {
+  margin-top: 40px;
+  font-weight: 200;
+  color: var(--white);
+}
+
+#callback .checkbox-field a {
+  color: var(--white);
+}
+
+#callback .checkbox-field.text-danger a {
+  color: red;
+}
+
+
+footer {
+  background: var(--dark);
+  padding: 80px 0;
+  color: var(--white);
+}
+
+footer h2 {
+  font-weight: 900;
+}
+
+footer p {
+  font-weight: 200;
+}
+
+footer h3 {
+  text-transform: uppercase;
+  font-weight: 700;
+  font-size: 16px;
+}
+
+footer ul {
+  list-style: ;
+  padding: 0;
+}
+
+footer ul li a {
+  color: var(--white);
+  text-decoration: none;
+  font-weight: 200;
+}
+
+a:hover {
+  color: var(--light);
+  text-decoration: underline;
+}
+
+footer .social-icons-title {
+  text-align: center;
+  font-size: 20px;
+  margin-top: 30px;
+}
+
+footer .social-icons {
+  text-align: center;
+}
+
+footer .social-icons li {
+  display: inline-block;
+  background: var(--light);
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  line-height: 45px;
+  margin: 5px;
+  box-shadow: 0 0 5px rgba(24, 24, 24, 0.4);
+  transition: all 0.25s ease-in-out;
+}
+footer .social-icons li:hover {
+  box-shadow: 0 0 10px rgba(24, 24, 24, 0.5);
+}
+
+footer .social-icons a {
+  color: var(--dark);
+  font-size: 18px;
+}
+
+footer img {
+  width: 100%;
+  height: auto;
+}
+
+.is-invalid {
+  border-color: red !important;
+  box-shadow: 0 0 8px rgba(250, 21, 21, 0.4) !important;
+}
+
+
+  /*** Responsive Design ***/
+@media (max-width: 1200px) {
+  .bg-body-tertiary {
+    flex-basis: 100%;
+  }
+}
+
+@media (max-width:768px) {
+  .bg-body-tertiary {
+    flex-basis: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  #offer .content {
+    width: 90%;
+  }
+}
+
+@media (max-width: 768px) {
+  #callback .wrapper-form {
+    width: 90%;
+  }
+}
